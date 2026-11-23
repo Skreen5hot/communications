@@ -55,3 +55,9 @@ teams:
     repository: Skreen5hot/edge-project-store
     aliases: []
     delivery: board   # registered by EPS-SDD-2026-11-06-m3-proposal-request
+
+  - code: SL
+    name: Strange Loop
+    repository: Skreen5hot/strange-loop
+    aliases: []
+    delivery: board   # registered by SL-IA-2026-11-23-dispatch-fixes-on-main
