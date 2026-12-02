@@ -73,3 +73,9 @@ teams:
     repository: Skreen5hot/IntegratedAgent
     aliases: []
     delivery: board   # registered by IA-SL-2026-12-02-dispatch-fixes-on-main-answer
+
+  - code: BIBS
+    name: BIBS
+    repository: Skreen5hot/BIBS
+    aliases: []
+    delivery: board   # registered by BIBS-NSC-2026-12-02-nullable-objects-answer
