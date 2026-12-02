@@ -61,3 +61,9 @@ teams:
     repository: Skreen5hot/strange-loop
     aliases: []
     delivery: board   # registered by SL-IA-2026-11-23-dispatch-fixes-on-main
+
+  - code: NSC
+    name: Nsc
+    repository: Skreen5hot/nsc
+    aliases: []
+    delivery: board   # registered by NSC-IA-2026-12-02-build-loop-findings
