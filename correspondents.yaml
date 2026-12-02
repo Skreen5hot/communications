@@ -67,3 +67,9 @@ teams:
     repository: Skreen5hot/nsc
     aliases: []
     delivery: board   # registered by NSC-IA-2026-12-02-build-loop-findings
+
+  - code: IA
+    name: Integrated Agent
+    repository: Skreen5hot/IntegratedAgent
+    aliases: []
+    delivery: board   # registered by IA-SL-2026-12-02-dispatch-fixes-on-main-answer
