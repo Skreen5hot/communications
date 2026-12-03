@@ -79,3 +79,9 @@ teams:
     repository: Skreen5hot/BIBS
     aliases: []
     delivery: board   # registered by BIBS-NSC-2026-12-02-nullable-objects-answer
+
+  - code: NSCGEN
+    name: Cism2nsc
+    repository: Skreen5hot/cism2nsc
+    aliases: []
+    delivery: board   # registered by NSCGEN-IA-2026-12-03-build-findings
