@@ -3,6 +3,17 @@
 Versions of [`PROTOCOL.md`](PROTOCOL.md). Each version is tagged `protocol-v<version>` and
 published as a GitHub Release.
 
+## 1.3 — 2026-12-24
+
+- **Rule 1, redaction at the sender's request.** A sender may ask a project to remove
+  material it should not have sent. The project records the request, removes exactly the
+  named spans in one commit, and lists the message in `communications/redactions.yaml`
+  with the request's id and its digests before and after. A checker accepts that one
+  further version of a listed message. History is not rewritten. The first case came from
+  SDD's record, at a sender's request of 2026-12-23.
+
+Every record that satisfied 1.2 still satisfies 1.3.
+
 ## 1.2 — 2026-11-06
 
 - **Codes: a team registers by speaking.** A team's first alert on the board adds it to
