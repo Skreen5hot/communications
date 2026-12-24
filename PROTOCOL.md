@@ -1,6 +1,6 @@
 # The communications protocol
 
-**Version 1.2** · the canonical text · changes are listed in [`CHANGELOG.md`](CHANGELOG.md)
+**Version 1.3** · the canonical text · changes are listed in [`CHANGELOG.md`](CHANGELOG.md)
 
 How the Skreen5hot projects record what they say to, and hear from, each other, and how
 they alert each other that something was said. Every project that corresponds keeps its own
@@ -83,6 +83,28 @@ digest of the body and requires it to equal `source.sha256`. A copy that has bee
      message now lives.
    - A message is never deleted. A file that was never a message (one with no header,
      or an empty file) may be removed, and the commit that removes it says so.
+   - **A redaction at the sender's request** is the one change a message may have. When a
+     message's sender asks for material it should not have sent to be removed, the
+     recording project removes exactly the spans the sender names, in one commit that
+     changes nothing else in the message. The sender's request is recorded first, as a
+     message of its own from that sender. The project lists each redacted message in
+     `communications/redactions.yaml`, with the request's id and the message's digests
+     before and after:
+
+     ```yaml
+     redactions:
+       - path: communications/abc/incoming/2026-01-01-example.md
+         request: ABC-XYZ-2026-01-05-redaction-request
+         before: <sha256 of the message as first committed>
+         after: <sha256 of the message as redacted>
+     ```
+
+     A checker accepts a listed message whose bytes two commits have set when the first
+     version digests to `before`, the current one to `after`, and the request is a recorded
+     message from the redacted message's sender. A redacted incoming message's body no
+     longer matches `source.sha256`; the checker checks that the first version's body
+     does. History is not rewritten. Refs to earlier commits still verify, and the earlier
+     bytes remain in them.
 2. **Status is derived, not written.** A `request` or `finding` is *open* until a later
    message answers it (its `in_reply_to` is the id) with type `answer` or
    `acknowledgment`. There is no status field to forget to update.
